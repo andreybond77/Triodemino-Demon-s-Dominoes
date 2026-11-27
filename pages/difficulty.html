@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#1a0b2e">
+  <title>Triomino — Сложность</title>
+  <link rel="stylesheet" href="../css/difficulty.css">
+</head>
+<body>
+  <div class="difficulty-page page-9x16">
+    <header class="difficulty-header">
+      <h1>🎚️ Сложность</h1>
+      <button class="btn btn-exit difficulty-exit" id="exitBtn" title="Назад">✕</button>
+    </header>
+
+    <div class="difficulty-list" id="difficultyList">
+      <button class="difficulty-card" data-level="easy">
+        <span class="difficulty-icon">😴</span>
+        <span class="difficulty-name">Easy</span>
+        <span class="difficulty-desc">Бес выбирает случайный допустимый ход. Идеально для знакомства с правилами.</span>
+        <span class="difficulty-badge">для новичков</span>
+      </button>
+
+      <button class="difficulty-card" data-level="normal">
+        <span class="difficulty-icon">😈</span>
+        <span class="difficulty-name">Normal</span>
+        <span class="difficulty-desc">Бес жадно максимизирует число контактов и сумму сторон. Стандартный режим.</span>
+        <span class="difficulty-badge">по умолчанию</span>
+      </button>
+
+      <button class="difficulty-card" data-level="hard">
+        <span class="difficulty-icon">👹</span>
+        <span class="difficulty-name">Hard</span>
+        <span class="difficulty-desc">Бес просчитывает, что останется вам после его хода: избегает открывать удобные стороны и заготавливает ловушки.</span>
+        <span class="difficulty-badge">для искушённых</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="../js/settings.js"></script>
+  <script src="../js/difficulty.js"></script>
+    <script src="../js/sw-register.js"></script>
+</body>
+</html>

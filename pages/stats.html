@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#1a0b2e">
+  <title>Triomino — Статистика</title>
+  <link rel="stylesheet" href="../css/stats.css">
+</head>
+<body>
+  <div class="stats-page page-9x16">
+    <header class="stats-header">
+      <h1>📊 Статистика</h1>
+      <button class="reset-icon" id="resetBtn" title="Сбросить статистику">🗑️</button>
+      <div class="stats-header-actions">
+        <button class="btn btn-exit" id="exitBtn" title="Выход">✕</button>
+      </div>
+    </header>
+
+    <main class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-icon">🎮</span>
+        <span class="stat-label">Всего партий</span>
+        <span class="stat-value" id="totalGames">0</span>
+      </div>
+      <div class="stat-card win">
+        <span class="stat-icon">🏆</span>
+        <span class="stat-label">Победы</span>
+        <span class="stat-value" id="wins">0</span>
+      </div>
+      <div class="stat-card lose">
+        <span class="stat-icon">💀</span>
+        <span class="stat-label">Поражения</span>
+        <span class="stat-value" id="losses">0</span>
+      </div>
+      <div class="stat-card draw">
+        <span class="stat-icon">🤝</span>
+        <span class="stat-label">Ничьи</span>
+        <span class="stat-value" id="draws">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">⭐</span>
+        <span class="stat-label">Средний счёт</span>
+        <span class="stat-value" id="avgScore">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">🔥</span>
+        <span class="stat-label">Лучшая серия</span>
+        <span class="stat-value" id="bestStreak">0</span>
+      </div>
+    </main>
+
+    <section class="stats-history">
+      <h2>Последние игры</h2>
+      <div id="historyList"></div>
+    </section>
+  </div>
+  <script src="../js/stats-store.js"></script>
+  <script src="../js/stats.js"></script>
+    <script src="../js/sw-register.js"></script>
+</body>
+</html>

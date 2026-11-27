@@ -1,0 +1,118 @@
+@import url('base.css');
+
+.difficulty-page {
+  gap: 24px;
+  padding: 24px 20px;
+  align-items: stretch;
+  justify-content: flex-start;
+}
+
+.difficulty-header {
+  position: relative;
+  text-align: center;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #ffcc00;
+  box-shadow: 0 6px 20px rgba(255, 204, 0, 0.2);
+  flex-shrink: 0;
+}
+
+.difficulty-header h1 {
+  font-size: clamp(22px, 5vw, 34px);
+  color: #ffcc00;
+  letter-spacing: 2px;
+  text-shadow: 0 0 20px #ffcc00;
+}
+
+.difficulty-exit {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+}
+
+.difficulty-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.difficulty-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 18px 18px 60px;
+  background: rgba(42, 26, 74, 0.55);
+  border: 2px solid rgba(255, 204, 0, 0.25);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-align: left;
+  font-family: inherit;
+  color: #fff;
+}
+
+.difficulty-card:hover {
+  background: rgba(74, 42, 122, 0.6);
+  border-color: rgba(255, 204, 0, 0.7);
+  transform: translateY(-2px);
+  box-shadow: 0 0 24px rgba(255, 204, 0, 0.3);
+}
+
+.difficulty-card.selected {
+  border-color: #4dff88;
+  background: rgba(46, 74, 40, 0.55);
+  box-shadow: 0 0 28px rgba(77, 255, 136, 0.45);
+}
+
+.difficulty-card.selected::after {
+  content: '✓';
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 22px;
+  color: #4dff88;
+  font-weight: bold;
+  text-shadow: 0 0 12px #4dff88;
+}
+
+.difficulty-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 30px;
+  line-height: 1;
+}
+
+.difficulty-name {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffcc00;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(255, 204, 0, 0.5);
+}
+
+.difficulty-desc {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #d8d0f0;
+}
+
+.difficulty-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  border-radius: 6px;
+  background: rgba(201, 184, 255, 0.15);
+  border: 1px solid rgba(201, 184, 255, 0.4);
+  color: #c9b8ff;
+  text-transform: uppercase;
+  align-self: flex-start;
+  margin-top: 2px;
+}

@@ -1,0 +1,141 @@
+@import url('base.css');
+
+.stats-page {
+  gap: 24px;
+  padding: 20px;
+}
+
+.stats-header {
+  position: relative;
+  text-align: center;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #ffcc00;
+  box-shadow: 0 6px 20px rgba(255, 204, 0, 0.2);
+  flex-shrink: 0;
+}
+
+.stats-header h1 {
+  font-size: clamp(22px, 5vw, 34px);
+  color: #ffcc00;
+  letter-spacing: 2px;
+  text-shadow: 0 0 20px #ffcc00;
+}
+
+.stats-header-actions {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 10;
+}
+
+.reset-icon {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 10;
+  background: transparent;
+  border: 1px solid #ff6b6b;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #ff6b6b;
+}
+.reset-icon:hover {
+  background: rgba(255, 107, 107, 0.15);
+  box-shadow: 0 0 12px rgba(255, 107, 107, 0.7);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  align-content: start;
+  padding-right: 4px;
+}
+
+.stats-grid::-webkit-scrollbar { width: 6px; }
+.stats-grid::-webkit-scrollbar-track { background: transparent; }
+.stats-grid::-webkit-scrollbar-thumb {
+  background: rgba(255, 204, 0, 0.35);
+  border-radius: 3px;
+}
+
+.stat-card {
+  background: rgba(42, 26, 74, 0.6);
+  border: 1px solid rgba(255, 204, 0, 0.3);
+  border-radius: 14px;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.5), 0 0 12px rgba(255, 204, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.5), 0 0 20px rgba(255, 204, 0, 0.4);
+}
+
+.stat-icon { font-size: 30px; line-height: 1; }
+.stat-label {
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #c9b8ff;
+  text-transform: uppercase;
+  text-align: center;
+}
+.stat-value {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ffcc00;
+  text-shadow: 0 0 12px rgba(255, 204, 0, 0.6);
+}
+
+.stat-card.win .stat-value { color: #4dff88; text-shadow: 0 0 12px rgba(77, 255, 136, 0.6); }
+.stat-card.lose .stat-value { color: #ff6b6b; text-shadow: 0 0 12px rgba(255, 107, 107, 0.6); }
+.stat-card.draw .stat-value { color: #c9b8ff; text-shadow: 0 0 12px rgba(201, 184, 255, 0.6); }
+
+/* История последних игр */
+.stats-history {
+  background: rgba(42, 26, 74, 0.5);
+  border: 1px solid rgba(255, 204, 0, 0.25);
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+.stats-history h2 {
+  font-size: 14px;
+  color: #ffcc00;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.stats-history-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 4px 0;
+  border-bottom: 1px dashed rgba(201, 184, 255, 0.2);
+  color: #d8d0f0;
+}
+.stats-history-row:last-child { border-bottom: none; }
+.stats-history-row .h-result.win  { color: #4dff88; }
+.stats-history-row .h-result.lose { color: #ff6b6b; }
+.stats-history-row .h-result.draw { color: #c9b8ff; }

@@ -1,0 +1,71 @@
+@import url('base.css');
+
+.menu-page {
+  gap: 30px;
+  padding: 30px 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-exit {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+}
+
+.menu-title {
+  font-size: clamp(28px, 7vw, 48px);
+  color: #ffcc00;
+  letter-spacing: 4px;
+  text-shadow: 0 0 25px #ffcc00;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.menu-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+  max-width: 320px;
+}
+
+.menu-btn {
+  padding: 18px 24px;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #ffcc00;
+  background: linear-gradient(135deg, #2a1a4a, #1a0b2e);
+  border: 2px solid #ffcc00;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 0 15px rgba(255, 204, 0, 0.3);
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  position: relative;
+}
+
+.menu-btn:hover {
+  background: linear-gradient(135deg, #4a2a7a, #2a1a4a);
+  box-shadow: 0 0 30px rgba(255, 204, 0, 0.8);
+  transform: translateY(-2px);
+}
+
+.menu-btn:active { transform: translateY(0); }
+
+.menu-btn-hint {
+  position: absolute;
+  right: 14px;
+  font-size: 13px;
+  font-weight: normal;
+  letter-spacing: 1px;
+  color: #c9b8ff;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
